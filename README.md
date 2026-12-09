@@ -33,7 +33,7 @@ Google's **Rambler** (next-generation AI voice dictation with smart punctuation,
 
 ### Voice & AI
 - **Gemini Rambler (with In-Draft Voice Edit) — All Devices:** Pixel-exclusive AI dictation unlocked for non-Pixel phones and tablets (`arm64-v8a`), supporting in-draft voice editing, smart punctuation, and a quick toggle between **Rambler** and classic **Gboard Voice Typing**.
-- **Cloud Inference (Gboard Server):** Enables Gboard server cloud inference so Rambler AI dictation and rewriting work smoothly even on devices without on-device Gemini Nano support.
+- **Cloud Inference (Gboard Server) & Manual Backend Switcher:** Enables Gboard server cloud inference so Rambler AI works smoothly on non-Pixel devices, while also offering a **Manual Backend Switcher** (`GBOARD_SERVER`, `AICORE`, `ASTREA`) for Pixel owners.
 - **Verbatim Dictation Mode Toggle:** Dedicated **Verbatim Dictation Mode** toggle in **Advanced settings → Rambler & Voice** to transcribe your exact spoken words, repetitions, and sentence structure without summarizing or rephrasing.
 - **Advanced Voice Typing & AI Writing Tools:** Automatic punctuation, offline speech support, improved dictation handling (preserving existing text and diacritics), and **AI Writing Tools** enabled across all languages and keyboards.
 - **Enable Mic During Call (Rambler & Standard Voice Typing):**
