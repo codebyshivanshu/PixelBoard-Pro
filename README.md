@@ -38,6 +38,7 @@ Google's **Rambler** (next-generation AI voice dictation with smart punctuation,
 - **Advanced Voice Typing & AI Writing Tools:** Automatic punctuation, offline speech support, improved dictation handling (preserving existing text and diacritics), and **AI Writing Tools** enabled across all languages and keyboards.
 - **Enable Mic During Call (Rambler & Standard Voice Typing):**
   - Keep voice typing working during **internet/VoIP calls** (WhatsApp, Meet, Discord, etc.) and phone calls.
+  - **Live Call Transcription:** While on an active call, turning on the keyboard mic lets you transcribe what is being spoken (including the other caller's voice when audible on speaker/call audio) directly into Notepad or any text field.
   - Accessible directly below **Use voice typing** in **Settings → Voice typing** (with `>` arrow) and from **Advanced settings → Rambler & Voice → Enable voice typing during call**.
   - Uses a lightweight, zero-telemetry `AccessibilityService` (**PixelBoard Pro Mic During Call**) with a live status checkmark and guided setup.
   - Shows a helpful prompt (*"Please Enable Mic During Call feature in your PixelBoard Pro setting"*) if you try dictating during a call before turning it on.
