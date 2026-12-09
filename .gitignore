@@ -1,0 +1,19 @@
+# Gradle & build caches
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+.DS_Store
+
+# Temporary & signing data (never commit keystore or stock APKs)
+tools/patcher-data/
+tools/APKEditor*.jar
+*.keystore
+*.jks
+*.apk
+*.apk.idsig
+output/
+input/
+*.log
+scratch/
