@@ -161,6 +161,12 @@ This project is licensed under the **GNU General Public License v3.0 (GPLv3)** �
 
 ---
 
+## Support the Project
+
+If you find **PixelBoard Pro** helpful, please consider giving this repository a ⭐ on GitHub — it helps more Android users discover the project and motivates future updates!
+
+---
+
 <div align="center">
   Maintained by <strong>Instodia</strong> • <a href="https://github.com/instodia/PixelBoard-Pro">github.com/instodia/PixelBoard-Pro</a>
 </div>
