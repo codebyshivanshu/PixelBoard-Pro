@@ -16,6 +16,8 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -24,7 +26,8 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 code {
@@ -34,13 +37,15 @@ code {
   color: #b7f5d2;
   padding: 2px 6px;
   border-radius: 6px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .bg-glow {
   position: fixed;
   inset: -20% auto auto 50%;
   transform: translateX(-50%);
-  width: 900px;
+  width: min(900px, 100vw);
   height: 520px;
   background: radial-gradient(circle, rgba(15, 157, 88, 0.22) 0%, rgba(15, 157, 88, 0) 70%);
   pointer-events: none;
@@ -385,6 +390,7 @@ h1 {
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 18px;
   padding: 24px;
+  min-width: 0;
 }
 
 .card-badge {
@@ -467,6 +473,8 @@ h1 {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  max-width: 100%;
+  min-width: 0;
   background: #060a08;
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -474,10 +482,15 @@ h1 {
 }
 
 .cmd-box code {
+  flex: 1;
+  min-width: 0;
   background: transparent;
   padding: 0;
   overflow-x: auto;
   white-space: nowrap;
+  word-break: normal;
+  overflow-wrap: normal;
+  -webkit-overflow-scrolling: touch;
 }
 
 .copy-btn {
@@ -587,17 +600,80 @@ h1 {
     grid-template-columns: 1fr;
   }
 
+  .hero-copy,
+  .hero-card,
+  .spotlight-box,
+  .author-card,
+  .shot-card {
+    min-width: 0;
+  }
+
   .screenshots-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 600px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .nav-inner {
+    height: 60px;
+  }
+
   .nav-links a:not(.nav-cta) {
     display: none;
   }
 
+  .hero {
+    padding: 36px 0 28px;
+  }
+
+  .hero-grid {
+    gap: 24px;
+  }
+
+  .download-actions {
+    flex-direction: column;
+  }
+
+  .download-actions .btn,
+  .author-links .btn {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .hero-card,
+  .spotlight-box,
+  .card,
+  .author-card {
+    padding: 20px;
+  }
+
+  .section {
+    padding: 42px 0;
+  }
+
+  .section-head {
+    margin-bottom: 24px;
+  }
+
   .screenshots-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .shot-card {
+    padding: 8px;
+  }
+
+  .shot-card figcaption {
+    font-size: 0.78rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 6px;
   }
 }
