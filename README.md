@@ -58,6 +58,19 @@ Google's **Rambler** (next-generation AI voice dictation with smart punctuation,
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="images/screenshots/ss4.jpeg" alt="PixelBoard Pro Settings - Advanced Voice Typing" width="210" /><br /><sub><b>Advanced Voice Typing</b></sub></td>
+    <td align="center"><img src="images/screenshots/ss1.jpeg" alt="Voice Typing - Enable Mic During Call & Rambler" width="210" /><br /><sub><b>Mic During Call &amp; Rambler</b></sub></td>
+    <td align="center"><img src="images/screenshots/ss2.jpeg" alt="PixelBoard Pro Settings - Hide Icon, Updates & Share" width="210" /><br /><sub><b>Launcher, Updates &amp; Share</b></sub></td>
+    <td align="center"><img src="images/screenshots/ss3.jpeg" alt="Advanced Settings - Rambler & Expressive Look" width="210" /><br /><sub><b>Advanced Settings</b></sub></td>
+  </tr>
+</table>
+
+---
+
 ## Supported Stock Gboard Versions
 
 Built for `com.google.android.inputmethod.latin` (`arm64-v8a` APK):
