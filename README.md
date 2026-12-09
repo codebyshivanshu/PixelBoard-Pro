@@ -32,24 +32,26 @@ Google's **Rambler** (next-generation AI voice dictation with smart punctuation,
 ## Key Features
 
 ### Voice & AI
-- **Rambler AI Dictation (All Devices):** Pixel-exclusive AI dictation unlocked for non-Pixel phones and tablets, with an easy toggle between **Rambler** and standard **Gboard Voice Typing**.
-- **Advanced Voice Typing:** Automatic punctuation, offline speech support, and improved dictation handling (preserving existing text and diacritics).
-- **AI Writing Tools:** Enabled across all languages and keyboards.
+- **Gemini Rambler (with In-Draft Voice Edit) — All Devices:** Pixel-exclusive AI dictation unlocked for non-Pixel phones and tablets (`arm64-v8a`), supporting in-draft voice editing, smart punctuation, and a quick toggle between **Rambler** and classic **Gboard Voice Typing**.
+- **Cloud Inference (Gboard Server):** Enables Gboard server cloud inference so Rambler AI dictation and rewriting work smoothly even on devices without on-device Gemini Nano support.
+- **Verbatim Dictation Mode Toggle:** Dedicated **Verbatim Dictation Mode** toggle in **Advanced settings → Rambler & Voice** to transcribe your exact spoken words, repetitions, and sentence structure without summarizing or rephrasing.
+- **Advanced Voice Typing & AI Writing Tools:** Automatic punctuation, offline speech support, improved dictation handling (preserving existing text and diacritics), and **AI Writing Tools** enabled across all languages and keyboards.
 - **Enable Mic During Call (Rambler & Standard Voice Typing):**
   - Keep voice typing working during **internet/VoIP calls** (WhatsApp, Meet, Discord, etc.) and phone calls.
   - Accessible directly below **Use voice typing** in **Settings → Voice typing** (with `>` arrow) and from **Advanced settings → Rambler & Voice → Enable voice typing during call**.
   - Uses a lightweight, zero-telemetry `AccessibilityService` (**PixelBoard Pro Mic During Call**) with a live status checkmark and guided setup.
   - Shows a helpful prompt (*"Please Enable Mic During Call feature in your PixelBoard Pro setting"*) if you try dictating during a call before turning it on.
 
-### Launcher, UI & Customization
+### Launcher, UI & Productivity Tools
+- **Material 3 Expressive Rounded Keys:** Rounded keycaps, rounded top corners, sunburst toolbar styling, and a green (`#0F9D58`) Material You icon.
+- **Camera OCR Text Scan:** Scan printed or on-screen text directly with your camera and insert it straight into any text field.
+- **One-Tap Unpinned Clipboard Cleanup:** Clear all unpinned clipboard history items in a single tap while keeping pinned clips intact, alongside configurable clipboard retention.
+- **Removed Character Limits on Translation:** No character cap in Gboard's built-in Google Translate bar, plus unlimited undo history and restored frequently used emojis.
 - **Hide Icon in Launcher:**
   - Dedicated **Hide icon in launcher** screen (at the top of Gboard Settings and inside **Advanced settings**).
   - Works directly on Android 9 and below, system apps, or Android 10+ via a one-time ADB command (`adb shell settings put global show_hidden_icon_apps_enabled 0`) with a built-in step-by-step checklist.
   - Removes Gboard's redundant native *"Show in app list"* toggle from **Preferences**.
-- **Material 3 Expressive Look:** Rounded keycaps, rounded top corners, sunburst toolbar styling, and a green (`#0F9D58`) Material You icon.
-- **Clean Defaults & Quality-of-Life Tweaks:**
-  - **Emoji fast-access row** turned **OFF** by default in *Emoji, Stickers, and GIFs*.
-  - Restored frequently used emojis, unlimited undo history, and unlimited Google Translate input length.
+- **Clean Defaults:** **Emoji fast-access row** turned **OFF** by default in *Emoji, Stickers, and GIFs*.
 
 ### Coexistence, Updates & Sharing
 - **Side-by-Side Installation (`com.instodia.pixelboard`):** Installs cleanly alongside official Gboard without replacing it.
